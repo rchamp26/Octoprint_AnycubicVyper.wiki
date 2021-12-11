@@ -2,6 +2,8 @@
 
 # My Anycubic Vyper Setup
 
+[Helpful G-Code for PrusaSlicer Vyper profile](https://github.com/rchamp26/Octoprint_AnycubicVyper/wiki/Helpful-GCODE-for-Vyper)
+
 ## The Build
 ### Hardware
 - [Anycubic Vyper](https://www.anycubic.com/products/anycubic-vyper)
