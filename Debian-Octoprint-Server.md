@@ -85,11 +85,32 @@ sudo service octoprint start
 ```
 
 #### Systemd
+Download the systemd files to the locations shown:
+```
+octoprint.service   => /etc/systemd/system/octoprint.service
+```
+In the octoprint.service file, make sure to change [yourusername] to the user on your machine you've configured. 
+
+Next, enable and start the octoprint service:
+```
+# Enable octoprint service
+sudo systemctl enable octoprint
+
+# and start it
+sudo systemctl start octoprint
+```
 
 
-More References:
-- [Official Octoprint Source Code][ref-0]
-- [Reference 1][ref-1]
+
+
+
+
+
+
+
+> More References:
+> - [Official Octoprint Source Code][ref-0]
+> - [Reference 1][ref-1]
 
 [ref-0]: https://github.com/OctoPrint/OctoPrint
 [ref-1]: https://community.octoprint.org/t/octoprint-on-debian-10-5-up-and-running-fine/23826
