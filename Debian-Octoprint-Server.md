@@ -59,7 +59,7 @@ sudo usermod -aG tty [yourusername]
 sudo usermod -aG dialout [yourusername]
 ```
 
-__Note__: You may need to log out and back in for the changes to take effect.
+> __Note__: You may need to log out and back in for the changes to take effect.
 
 
 
