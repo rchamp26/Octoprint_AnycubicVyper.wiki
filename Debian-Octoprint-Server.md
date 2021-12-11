@@ -131,6 +131,9 @@ In Octoprint, under Settings > Server
 
 ![octoprint server commands](https://github.com/rchamp26/Octoprint_AnycubicVyper/blob/main/octoprint-server-commands.png)
 
+I don't like having the option to shutdown from the webUI, so I leave that blank.
+
+
 
 
 
