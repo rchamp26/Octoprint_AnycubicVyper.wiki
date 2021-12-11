@@ -22,7 +22,7 @@ As an added bonus, this doesn't have the under voltage issues I couldn't get aro
 
 The biggest challenge I had manually installing Octoprint on anything other than the prebuilt octopi image was piecing together information from other forums and posts scattered about the net. Hopefully this writeup will help others looking to deploy Octoprint on a proper PC instead of a Raspberry Pi.
 
-__Important__: This guide expects you to have a more than basic grasp of the Linux command line. In order to follow it you'll need to know:
+> __Important__: This guide expects you to have a more than basic grasp of the Linux command line. In order to follow it you'll need to know:
 
 - how to issue commands on the shell
 - how to edit a text file from the command line
