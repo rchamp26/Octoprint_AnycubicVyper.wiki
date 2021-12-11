@@ -29,21 +29,6 @@ Info on how to setup your octoprint server with Canvas and Palette plugins [here
 
 #### The Spaghetti Detective (offline running locally)
 More details can be found at the official Github [Page][op-vyper-tsd]
-#### Other Noteworthy plugins
-TBD
-
-#### Octolapse
-TBA - I decided to hold off on this for now as you really need to have things dialed in and configured properly, otherwise you can end up with messy prints, stringing, or a completely failed print
-
-
-## Prusaslicer
-
-### Main setup
-TBD
-### P2PP integration
-[P2PP](https://github.com/tomvandeneede/p2pp)
-Manual for setting up P2PP for the Palette2 is here [https://github.com/tomvandeneede/p2pp/blob/master/docs/P2PP%20user%20manual.pdf](https://github.com/tomvandeneede/p2pp/blob/master/docs/P2PP%20user%20manual.pdf)
-
 
 ### GCODE Settings
 
