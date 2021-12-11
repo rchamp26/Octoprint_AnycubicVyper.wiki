@@ -2,8 +2,8 @@
 
 # My Anycubic Vyper Setup
 
-- [Helpful G-Code for PrusaSlicer Vyper profile](https://github.com/rchamp26/Octoprint_AnycubicVyper/wiki/Helpful-GCODE-for-Vyper)
-- [Webcam Config](https://github.com/rchamp26/Octoprint_AnycubicVyper/wiki/Webcam-config)
+## [Helpful G-Code for PrusaSlicer Vyper profile](https://github.com/rchamp26/Octoprint_AnycubicVyper/wiki/Helpful-GCODE-for-Vyper)
+## [Webcam Config](https://github.com/rchamp26/Octoprint_AnycubicVyper/wiki/Webcam-config)
 
 ## The Build
 ### Hardware
