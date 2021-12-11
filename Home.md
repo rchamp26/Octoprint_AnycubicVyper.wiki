@@ -1,10 +1,10 @@
 ![Supports amd64 Architecture][op-vyper-amd64-shield]
 
 # My Anycubic Vyper Setup
-
-## [Helpful G-Code for PrusaSlicer Vyper profile](https://github.com/rchamp26/Octoprint_AnycubicVyper/wiki/Helpful-GCODE-for-Vyper)
-## [Webcam Config](https://github.com/rchamp26/Octoprint_AnycubicVyper/wiki/Webcam-config)
-## [Docker Mjpg-streamer Config](https://github.com/rchamp26/Octoprint_AnycubicVyper/wiki/Docker-mjpg-streamer-config)
+- ### [Debian Octoprint Server](https://github.com/rchamp26/Octoprint_AnycubicVyper/wiki/Debian-Octoprint-Server)
+- ### [Helpful G-Code for PrusaSlicer Vyper profile](https://github.com/rchamp26/Octoprint_AnycubicVyper/wiki/Helpful-GCODE-for-Vyper)
+- ### [Webcam Config](https://github.com/rchamp26/Octoprint_AnycubicVyper/wiki/Webcam-config)
+- ### [Docker Mjpg-streamer Config](https://github.com/rchamp26/Octoprint_AnycubicVyper/wiki/Docker-mjpg-streamer-config)
 
 ## The Build
 ### Hardware
