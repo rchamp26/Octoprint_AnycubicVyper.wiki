@@ -80,9 +80,13 @@ You can test getting a snapshot by using the following url in your browser
 Now when configuring Octoprint you will be able to use those URLs to set up the webcam functionality
 
 # Octoprint Webcam Config
+
 ## Octoprint Webcam Setup
+
 Stream URL: `http://[YourHostDeviceIPAddress]:8090/?action=stream`
+
 Snapshot URL: `http://[YourHostDeviceIPAddress]:8090/?action=snapshot`
+
 Path to FFMPEG: `/usr/bin/ffmpeg`
 
 
