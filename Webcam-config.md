@@ -1,6 +1,6 @@
 
-### Webcam setup
-I used a NexiGo N660p camera, which is pretty much plug and play. 
+# Webcam setup
+I use a NexiGo N660p camera, which is pretty much plug and play. 
 
 You can find out what it is connected path by using the command `ls /dev/v*` first before plugging it in and then again after. You should see the camera show up as `/dev/video0` if you have no other video capable USB devices plugged in. The N660p showed up as two devices (video0 and video1). In this case we'll just use `/dev/video0`. Installing the program `v4l2` allowed to disable autofocus and tweak camera settings for better performance. 
 
@@ -50,5 +50,7 @@ Make sure the file is executable.
 To make sure the script runs after every reboot, use `crontab -e`,  and append following line to the file then save and exit
 
 `@reboot bash /home/octoprint/fixcam.sh`
+
+
 
 
