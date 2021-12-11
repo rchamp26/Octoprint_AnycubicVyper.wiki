@@ -4,7 +4,8 @@ I used MJPG streamer in a docker to keep it contained from Octoprint and the hos
 # Update the device
 `sudo apt update`
 `sudo apt upgrade`
-# install pre-reqs
+
+# Install pre-reqs
 ```
 sudo apt install \
 apt-transport-https \ 
