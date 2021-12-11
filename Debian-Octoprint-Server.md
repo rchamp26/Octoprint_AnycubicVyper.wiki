@@ -75,11 +75,11 @@ octoprint.init      => /etc/init.d/octoprint
 In the octoprint.default file, make sure to change [yourusername] to the user on your machine you've configured. 
 
 Next, enable and start the octoprint service:
-#### Enable octoprint service
+Enable octoprint service
 ```
 sudo update-rc.d octoprint defaults
 ```
-#### and start it
+start it
 ```
 sudo service octoprint start
 ```
@@ -93,12 +93,12 @@ In the octoprint.service file, make sure to change [yourusername] to the user on
 
 Next, enable and start the octoprint service:
 
-#### Enable octoprint service
+Enable octoprint service
 ```
 sudo systemctl enable octoprint
 ```
 
-#### and start it
+and start it
 ```
 sudo systemctl start octoprint
 ```
