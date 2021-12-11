@@ -12,6 +12,19 @@ As an added bonus, this doesn't have the under voltage issues I couldn't get aro
 
 The biggest challenge I had manually installing Octoprint on anything other than the prebuilt octopi image was piecing together information from other forums and posts scattered about the net. Hopefully this writeup will help others looking to deploy Octoprint on a proper PC instead of a Raspberry Pi.
 
+__Important__: This guide expects you to have a more than basic grasp of the Linux command line. In order to follow it you'll need to know:
+
+- how to issue commands on the shell,
+- how to edit a text file from the command line,
+- what the difference is between your user account (e.g. pi) and the superuser account root,
+- how to SSH into your Pi (so you don't need to also attach keyboard and monitor),
+- how to use Git and
+- how to use the Internet to help you if you run into problems.
+
+
+
+
+
 1. Install Debian onto the PC using any of the USB methods out there. 
 I typically download a copy of a Debian non-free image, then use Balena Etcher to create a bootable USB from the image. 
 Stick the USB in, power on, and use the appropriate function key to enter the boot menu. Select the USB you entered to boot from. Proceed with the Debian install. I typically make sure to enable the ssh server at install so I can run the machine headless after this process and control it from my laptop over ssh. 
@@ -21,7 +34,7 @@ Stick the USB in, power on, and use the appropriate function key to enter the bo
 ```
 sudo update
 sudo upgrade
-sudo apt install python3 python3-dev python-pip git virtualenv
+sudo apt install python3 python3-dev python3-setuptools python-pip git virtualenv libyaml-dev build-essential
 ```
 
 3. Install Octoprint
@@ -32,6 +45,16 @@ virtualenv [foldername]             #choose your foldername, i.e Vyper
 ./[foldername]/bin/pip install .    #don't forget the '.'!!
 
 ```
+You may need to add the user to the dialout group and tty group so that the user can access the serial ports before starting Octoprint:
+```
+sudo usermod -aG tty [yourusername]
+sudo usermod -aG dialout [yourusername]
+```
+
+__Note__: You may need to log out and back in for the changes to take effect.
+
+
+
 
 More References:
 - [Official Octoprint Source Code][ref-0]
@@ -39,3 +62,4 @@ More References:
 
 [ref-0]: https://github.com/OctoPrint/OctoPrint
 [ref-1]: https://community.octoprint.org/t/octoprint-on-debian-10-5-up-and-running-fine/23826
+[ref-3]: https://community.octoprint.org/t/setting-up-octoprint-on-a-raspberry-pi-running-raspbian-or-raspberry-pi-os/2337
