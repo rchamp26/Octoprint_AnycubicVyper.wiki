@@ -34,7 +34,7 @@ Check to see if a user group "docker" has been created. If so, add your user to 
 
 `sudo usermod -aG docker [yourusername]`
 
-Log out and lock back in for changes to take effect
+Log out and lock back in for changes to take effect.
 Once logged back in, check to see if Docker is up and running
 `docker ps`
 
