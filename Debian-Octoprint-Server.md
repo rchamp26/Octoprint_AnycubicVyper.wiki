@@ -139,6 +139,8 @@ Restart System: `sudo reboot`
 I don't like having the option to shutdown from the webUI, so I leave that blank.
 
 ## Plugins
+#### Canvas and Palette Plugins
+Info on how to setup your octoprint server with Canvas and Palette plugins [here](https://support.mosaicmfg.com/Guide/Setup+Guide:+DIY+CANVAS+Hub+(OctoPi+++CANVAS+and+P2+Plugins)/42)
 - [Mosaic plugins](https://support.mosaicmfg.com/Guide/Setup+Guide:+DIY+CANVAS+Hub+(OctoPi+++CANVAS+and+P2+Plugins)/42)
   - [Canvas Plugin](https://gitlab.com/mosaic-mfg/canvas-plugin/-/archive/master/canvas-plugin-master.zip) 
   - [Palette 2 Plugin](https://gitlab.com/mosaic-mfg/palette-2-plugin/-/archive/master/palette-2-plugin-master.zip)
