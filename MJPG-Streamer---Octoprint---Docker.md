@@ -1,11 +1,12 @@
 
-I used MJPG streamer in a docker to keep it contained from Octoprint and the host machine itself. It's also very easy to update it should I even need to. 
+I used MJPG streamer in a docker container to keep it contained from Octoprint and the host machine itself. It's also very easy to update it should I ever need to. 
 
-# Update the device
+# Docker
+## Update the device
 `sudo apt update`
 `sudo apt upgrade`
 
-# Install pre-reqs
+## Install pre-reqs
 ```
 sudo apt install \
 apt-transport-https \ 
@@ -18,7 +19,7 @@ software-properties-common
 After this is installed, reboot your device
 `sudo reboot`
 
-# Install Docker
+## Install Docker
 From your home directory, create a directory and change to it
 ```
 mkdir docker
@@ -40,7 +41,7 @@ Once logged back in, check to see if Docker is up and running
 
 `docker ps`
 
-Install docker-compose
+## Install docker-compose
 
 `sudo apt install docker-compose`
 
@@ -78,8 +79,14 @@ You can test getting a snapshot by using the following url in your browser
 
 Now when configuring Octoprint you will be able to use those URLs to set up the webcam functionality
 
+# Octoprint Webcam Config
+## Octoprint Webcam Setup
+Stream URL: `http://[YourHostDeviceIPAddress]:8090/?action=stream`
+Snapshot URL: `http://[YourHostDeviceIPAddress]:8090/?action=snapshot`
+Path to FFMPEG: `/usr/bin/ffmpeg`
 
-More references on this topic below:
-- [Running OctoPrint with Cam Support in Docker - OrangePi, RaspberryPi, PC, and More!](https://www.youtube.com/watch?v=LcA9o6OGfEg)
+
+> More references on this topic below:
+> - [Running OctoPrint with Cam Support in Docker - OrangePi, RaspberryPi, PC, and More!](https://www.youtube.com/watch?v=LcA9o6OGfEg)
 
 > Written with [StackEdit](https://stackedit.io/).
