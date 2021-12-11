@@ -36,15 +36,17 @@ Check to see if a user group "docker" has been created. If so, add your user to 
 
 Log out and lock back in for changes to take effect.
 Once logged back in, check to see if Docker is up and running
+
 `docker ps`
 
 Install docker-compose
+
 `sudo apt install docker-compose`
 
 Create a docker-compose.yaml file for your mjpg-streamer container.
 ```
 mkdir mjpg-streamer && cd mjpg-streamer 
-nano docker-compose.yaml.yaml
+nano docker-compose.yaml
 ```
 Create your docker-compose file
 ```
@@ -64,14 +66,16 @@ services:
 
 To start it up use:
 `docker-compose up -d`
-The `-d` runs it as detached in the background.
-You should then be able to access the webcam feed by going to `http://[YourHostDeviceIPAddress]:8090/?action=stream`
 
-you can test you can get snapshots by using the following url in your browser
+The `-d` runs it as detached in the background.
+You should then be able to access the webcam feed by going to 
+
+`http://[YourHostDeviceIPAddress]:8090/?action=stream`
+
+You can test getting a snapshot by using the following url in your browser
 `http://[YourHostDeviceIPAddress]:8090/?action=snapshot`
 
-Now when configuring Octoprint you will be able to use those URLs to set up the webcam. 
-
+Now when configuring Octoprint you will be able to use those URLs to set up the webcam functionality
 
 
 More references on this topic below:
