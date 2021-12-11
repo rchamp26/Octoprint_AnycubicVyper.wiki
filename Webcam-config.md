@@ -1,9 +1,17 @@
+
 ### Webcam setup
-I used a NexiGo N660p camera. Pretty much plug and play. You can find out what it is connected as by using the command `ls /dev/v*` first before plugging in and then again after. You should see the camera show up as `/dev/video0` if you have no other video capable USB devices plugged in. The N660p showed up as two devices (video0 and video1). In this case we'll just use `/dev/video0`. Installing `v4l2` program allowed to disable autofocus and tweak camera settings for better performance. 
+I used a NexiGo N660p camera, which is pretty much plug and play. 
+
+You can find out what it is connected path by using the command `ls /dev/v*` first before plugging it in and then again after. You should see the camera show up as `/dev/video0` if you have no other video capable USB devices plugged in. The N660p showed up as two devices (video0 and video1). In this case we'll just use `/dev/video0`. Installing the program `v4l2` allowed to disable autofocus and tweak camera settings for better performance. 
+
 `sudo apt install v4l-utils`
-help and controls can be found by typing `v4l2-ctl --help`
-to see what features/controls v4l2 can do for your camera use:
+
+Help and controls can be found by typing 
+`v4l2-ctl --help`
+
+To see what features/controls v4l2 can do for your camera use:
 `v4l2-ctl -d /dev/video0 --list-ctrls`
+
 You should see something like this.
 ```
 
@@ -23,14 +31,24 @@ You should see something like this.
          exposure_auto_priority 0x009a0903 (bool)   : default=0 value=1
                    pan_absolute 0x009a0908 (int)    : min=-57600 max=57600 step=3600 default=0 value=0
                   tilt_absolute 0x009a0909 (int)    : min=-43200 max=43200 step=3600 default=0 value=0
+
                  focus_absolute 0x009a090a (int)    : min=0 max=1023 step=1 default=0 value=270
                      focus_auto 0x009a090c (bool)   : default=1 value=0
                   zoom_absolute 0x009a090d (int)    : min=0 max=3 step=1 default=0 value=0
 
 ```
-To disable auto-focus, you can use the `--set-ctrl=` flag
+
+To disable auto-focus, you can use the `--set-ctrl` flag
+
 `v4l2-ctl -d /dev/video0 --set-ctrl=focus_auto=0`
  
 I created a [fixcam.sh](https://github.com/rchamp26/Octoprint_AnycubicVyper/blob/main/fixcam.sh) bash file that I input all of the tweaks. 	
-Using `crontab -e` append following line
+Make sure the file is executable. 
+
+`chmod +x /path/to/fixcam.sh`
+
+To make sure the script runs after every reboot, use `crontab -e`,  and append following line to the file then save and exit
+
 `@reboot bash /home/octoprint/fixcam.sh`
+
+
