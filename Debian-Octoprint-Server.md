@@ -63,9 +63,9 @@ __Note__: You may need to log out and back in for the changes to take effect.
 
 
 
-### Init/systemd files 
+## Init/systemd files to Automatic Startup
 
-#### init
+### init
 Download the init.d files from the scripts folder to the locations shown:
 
 ```
@@ -75,16 +75,16 @@ octoprint.init      => /etc/init.d/octoprint
 In the octoprint.default file, make sure to change [yourusername] to the user on your machine you've configured. 
 
 Next, enable and start the octoprint service:
-##### Enable octoprint service
+#### Enable octoprint service
 ```
 sudo update-rc.d octoprint defaults
 ```
-##### and start it
+#### and start it
 ```
 sudo service octoprint start
 ```
 
-#### Systemd
+### Systemd
 Download the systemd files to the locations shown:
 ```
 octoprint.service   => /etc/systemd/system/octoprint.service
@@ -92,18 +92,44 @@ octoprint.service   => /etc/systemd/system/octoprint.service
 In the octoprint.service file, make sure to change [yourusername] to the user on your machine you've configured. 
 
 Next, enable and start the octoprint service:
-```
-# Enable octoprint service
-sudo systemctl enable octoprint
 
-# and start it
+#### Enable octoprint service
+```
+sudo systemctl enable octoprint
+```
+
+#### and start it
+```
 sudo systemctl start octoprint
 ```
 
+## Support restart/shutdown through OctoPrint's system menu
+In order for me to get this to work, I needed to add the user to the sudoers table. you must use `visudo` for this.
+
+```
+sudo visudo /etc/sudoers.d/octoprint-service
+```
+
+In the file enter:
+```
+[yourusername] ALL=(root) NOPASSWD: /usr/sbin/service
+
+```
+Where [yourusername] is the username you are using on your machine i.e. octoprint. 
+`octoprint ALL=(root) NOPASSWD: /usr/sbin/service`
+
+Do the same for the reboot command as well
+```
+sudo vidsudo /etc/sudoers.d/octoprint-reboot
+```
+
+Should look like this:
+`octoprint ALL=(root) NOPASSWD: /usr/sbin/reboot`
 
 
+In Octoprint, under Settings > Server
 
-
+![octoprint server commands](https://github.com/rchamp26/Octoprint_AnycubicVyper/blob/main/octoprint-server-commands.png)
 
 
 
