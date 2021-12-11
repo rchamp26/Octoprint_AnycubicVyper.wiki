@@ -1,0 +1,2 @@
+- [PrusaSlicer](https://www.prusa3d.com/page/prusaslicer_424/) for Slicing models on my laptop. Amazing tool! I'm waiting for the new XL to be released and will probably invest in one once the early kinks are ironed out
+-  [P2PP](https://github.com/tomvandeneede/p2pp) - Palette 2 Post Processing Tool for PrusaSlicer/Slic3r PE
