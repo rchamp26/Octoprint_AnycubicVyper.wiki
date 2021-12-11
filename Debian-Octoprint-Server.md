@@ -130,7 +130,9 @@ Should look like this:
 In Octoprint, under Settings > Server
 
 Restart Octoprint: `sudo /usr/sbin/service octoprint restart`
+
 Restart System: `sudo reboot`
+
 
 ![octoprint server commands](https://github.com/rchamp26/Octoprint_AnycubicVyper/blob/main/octoprint-server-commands.png)
 
