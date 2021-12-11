@@ -93,4 +93,3 @@ Path to FFMPEG: `/usr/bin/ffmpeg`
 > More references on this topic below:
 > - [Running OctoPrint with Cam Support in Docker - OrangePi, RaspberryPi, PC, and More!](https://www.youtube.com/watch?v=LcA9o6OGfEg)
 
-> Written with [StackEdit](https://stackedit.io/).
