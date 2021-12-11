@@ -138,6 +138,11 @@ Restart System: `sudo reboot`
 
 I don't like having the option to shutdown from the webUI, so I leave that blank.
 
+## Plugins
+- [Mosaic plugins](https://support.mosaicmfg.com/Guide/Setup+Guide:+DIY+CANVAS+Hub+(OctoPi+++CANVAS+and+P2+Plugins)/42)
+  - [Canvas Plugin](https://gitlab.com/mosaic-mfg/canvas-plugin/-/archive/master/canvas-plugin-master.zip) 
+  - [Palette 2 Plugin](https://gitlab.com/mosaic-mfg/palette-2-plugin/-/archive/master/palette-2-plugin-master.zip)
+  - [The Spaghetti Detective](https://github.com/TheSpaghettiDetective/TheSpaghettiDetective) - amazing tool for monitoring your prints and stopping them, if a failure is detected. Fully Opensource and you can run in locally if you're technical, otherwise i recommend using their cloud service. it's very reasonably priced (free for light use and inexpensive for heavy use)
 
 
 
