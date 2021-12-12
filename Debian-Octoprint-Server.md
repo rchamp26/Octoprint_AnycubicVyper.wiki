@@ -112,7 +112,7 @@ sudo visudo /etc/sudoers.d/octoprint-service
 
 In the file enter:
 ```
-[yourusername] ALL=(root) NOPASSWD: /usr/sbin/service
+[yourusername] ALL=(root) NOPASSWD: /usr/sbin/service octoprint *
 
 ```
 Where [yourusername] is the username you are using on your machine i.e. octoprint. 
