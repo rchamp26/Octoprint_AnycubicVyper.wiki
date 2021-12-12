@@ -146,6 +146,12 @@ Info on how to setup your octoprint server with Canvas and Palette plugins [here
   - [Palette 2 Plugin](https://gitlab.com/mosaic-mfg/palette-2-plugin/-/archive/master/palette-2-plugin-master.zip)
   - [The Spaghetti Detective](https://github.com/TheSpaghettiDetective/TheSpaghettiDetective) - amazing tool for monitoring your prints and stopping them, if a failure is detected. Fully Opensource and you can run in locally if you're technical, otherwise i recommend using their cloud service. it's very reasonably priced (free for light use and inexpensive for heavy use)
 
+#### MQTT
+[Octoprint-MQTT](https://plugins.octoprint.org/plugins/mqtt/)
+#### Home Assistant Auto Discovery
+MQTT and Home Assistant Discovery allow for more sensors being exposed to Hass to monitor and use in your Hass instance. Also allows for some commands to be sent back to Octoprint
+[Home Assistant Discovery](https://plugins.octoprint.org/plugins/homeassistant/)
+
 
 
 
