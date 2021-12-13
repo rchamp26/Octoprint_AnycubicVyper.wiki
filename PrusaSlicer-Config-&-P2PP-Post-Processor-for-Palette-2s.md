@@ -5,6 +5,7 @@
 
 ### My PrusaSlicer P2PP Printer Settings
 #### Start GCODE
+For the Vyper, I noticed I needed to make the `SPLICEOFFSET` a bit longer than recommended in the P2PP docs to get the proper transitions right. Still have a little work to do on load/unload amounts for white. The `EXTRAENDFILAMENT` I adjusted to 550mm. which ends the filament after a job right before the filament runout sensor. 
 ```
 G28 ; home all axes
 G1 Z5 F5000 ; lift nozzle
