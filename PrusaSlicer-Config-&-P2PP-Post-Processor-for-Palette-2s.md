@@ -3,7 +3,7 @@
    * Manual for setting up P2PP for the Palette2 is here [https://github.com/tomvandeneede/p2pp/blob/master/docs/P2PP%20user%20manual.pdf](https://github.com/tomvandeneede/p2pp/blob/master/docs/P2PP%20user%20manual.pdf)
 
 
-### My P2PP Printer config
+### My PrusaSlicer P2PP Printer Settings
 #### Start GCODE
 ```
 G28 ; home all axes
