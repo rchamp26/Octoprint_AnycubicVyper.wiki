@@ -6,6 +6,7 @@
 - ### [Webcam Config](https://github.com/rchamp26/Octoprint_AnycubicVyper/wiki/Webcam-config)
 - ### [Docker Mjpg-streamer Config](https://github.com/rchamp26/Octoprint_AnycubicVyper/wiki/Docker-mjpg-streamer-config)
 - ### [PrusaSlicer & P2PP Post-Processor configs](https://github.com/rchamp26/Octoprint_AnycubicVyper/wiki/PrusaSlicer-Config-&-P2PP-Post-Processor-for-Palette-2s)
+- ### [Vyper Bracket for Palette2 PTFE tube](https://github.com/rchamp26/Octoprint_AnycubicVyper/wiki/Vyper-Bracket-for-Palette2-PTFE-tube)
 
 
 #### The Spaghetti Detective (offline running locally)
