@@ -6,5 +6,7 @@ I remixed a bracket from two other models to make a bracket that fits the Vyper 
 - no supports
 - I always use a skirt which helps prime the filament before starting the actual print
 
+[https://www.thingiverse.com/thing:5242762](https://www.thingiverse.com/thing:5242762)
+
 ![Bracket-alone](https://github.com/rchamp26/Octoprint_AnycubicVyper/blob/8c255185de4cfc7826863b2a9021df297e2d4e11/images/IMG_20211207_194608.jpg)
 ![Bracket-mounted](https://github.com/rchamp26/Octoprint_AnycubicVyper/blob/8c255185de4cfc7826863b2a9021df297e2d4e11/images/IMG_20211207_195839.jpg)
