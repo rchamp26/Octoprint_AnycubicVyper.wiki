@@ -149,7 +149,7 @@ Info on how to setup your octoprint server with Canvas and Palette plugins [here
 #### MQTT
 [Octoprint-MQTT](https://plugins.octoprint.org/plugins/mqtt/)
 #### Home Assistant Auto Discovery
-MQTT and Home Assistant Discovery allow for more sensors being exposed to Hass to monitor and use in your Hass instance. Also allows for some commands to be sent back to Octoprint
+MQTT and Home Assistant Discovery allow for more sensors being exposed to Home Assistant to monitor and use in your Home Assistant instance. Also allows for some commands to be sent back to Octoprint
 [Home Assistant Discovery](https://plugins.octoprint.org/plugins/homeassistant/)
 
 
