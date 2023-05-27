@@ -30,6 +30,6 @@ Provide a more useful filename when exporting GCODE
 [input_filename_base]_{layer_height}mm_speed_0.4mm_nozzle_{temperature[0]}C_{filament_type[0]}_Vyper_{print_time}.gcode
 ```
 
-![image](https://github.com/rchamp26/Octoprint_AnycubicVyper/assets/46940374/137e6e4e-1bba-4586-b758-05fe92a798b1)
+![image](https://github.com/rchamp26/Octoprint_AnycubicVyper/assets/46940374/a900085a-d37e-491a-84fe-6dfcc29f0504)
 
 
