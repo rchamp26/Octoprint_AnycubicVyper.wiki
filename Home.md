@@ -9,6 +9,8 @@
 - ### [Vyper Bracket for Palette2 PTFE tube](https://github.com/rchamp26/Octoprint_AnycubicVyper/wiki/Vyper-Bracket-for-Palette2-PTFE-tube)
 
 ## PrusaSlicer General Printer Profile and Settings
+[[PrusaSlicer Normal Config   Printer Settings   0.4 nozzle]]
+[[PrusaSlicer Normal Config   Print Settings   0.4mm Nozzle]]
 [[PrusaSlicer Normal Config   Filament Settings]]
 
 #### The Spaghetti Detective (offline running locally)
