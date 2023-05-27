@@ -4,7 +4,6 @@ _Originally Based off of profile from StudioZombie3D_
 ## General
 ![image](https://github.com/rchamp26/Octoprint_AnycubicVyper/assets/46940374/25f846f7-f66c-4a72-b6c0-0b25e9f33ce6)
 
-
 ## Custom GCODE
 
 Start GCODE
@@ -70,4 +69,20 @@ Pause Print GCODE
 
 ```
 M601
+```
+
+## Machine Limits
+![image](https://github.com/rchamp26/Octoprint_AnycubicVyper/assets/46940374/f4672ee0-3f83-4ce6-98cb-9faafb4e1663)
+
+## Extruder 1
+![image](https://github.com/rchamp26/Octoprint_AnycubicVyper/assets/46940374/39029ace-6d62-4e4a-8ad6-2b12a855f2da)
+
+
+## Notes
+
+```
+Do not remove the following keywords! These keywords are used in the "compatible printer" condition of the print and filament profiles to link the particular print and filament profiles to this printer profile.
+PRINTER_VENDOR_ANYCUBIC
+PRINTER_MODEL_VYPER
+PRINTER_HAS_BOWDEN
 ```
