@@ -82,3 +82,24 @@ M600
 ```
 M601
 ```
+
+## Machine Limits
+![image](https://github.com/rchamp26/Octoprint_AnycubicVyper/assets/46940374/2756b90b-bbb0-4b33-a77a-ef6f14c39a23)
+
+
+## Extruder 1 
+![image](https://github.com/rchamp26/Octoprint_AnycubicVyper/assets/46940374/67975866-be44-4882-9164-27fa0da186fd)
+
+## Extruder 2
+![image](https://github.com/rchamp26/Octoprint_AnycubicVyper/assets/46940374/3f26271a-b168-4c86-afd4-fc31fab608bc)
+
+## Extruder 3
+![image](https://github.com/rchamp26/Octoprint_AnycubicVyper/assets/46940374/cb62d945-ffc5-49b1-aba7-ab533f4324d9)
+
+## Extruder 4
+![image](https://github.com/rchamp26/Octoprint_AnycubicVyper/assets/46940374/e6d5c7c9-b998-4078-b95d-c95082c39faf)
+
+
+## Single Extruder MM Setup
+![image](https://github.com/rchamp26/Octoprint_AnycubicVyper/assets/46940374/276ab4f9-1666-4ab2-981f-04b6f954d2f5)
+
