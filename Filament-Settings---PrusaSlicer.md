@@ -2,9 +2,9 @@ This is an example I use for Overture Matte PLA. Should be able to use for Most 
 
 ## Before You Use
 Make sure to 
-* Calibrate Esteps
-* flow/Extrusion Multiplier test 
-* do a linear advance test (if using community firmware)
+* Calibrate Esteps [Teaching Tech's Printer Calibration - E-steps](https://teachingtechyt.github.io/calibration.html#esteps)
+* flow/Extrusion Multiplier test - [Teaching Tech's Printer Calibration - Flow](https://teachingtechyt.github.io/calibration.html#flow)
+* do a linear advance test (if using [Community Firmware](https://pasha4ur.org.ua/articles/anycubic-vyper-overviews-guides-adjustments-settings-tips-modifications-upgrades-and-custom-firmwares/8) - I highly recommend) 
 * Temp tower  
 
 ## Filament
